@@ -5,4 +5,7 @@ public class Task {
         this.title = title;
         this.completed = false;
         }
+        public void completed(){
+        this.completed = true;
+        }
 }
