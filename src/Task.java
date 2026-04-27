@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class Task {
     String title;
     boolean completed;
@@ -8,4 +10,5 @@ public class Task {
         public void completed(){
         this.completed = true;
         }
+
 }
